@@ -1,0 +1,15 @@
+# Environment and secrets (do not commit)
+.env
+.env.*
+!.env.example
+
+# Build output
+/gh-org-sync
+*.exe
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
